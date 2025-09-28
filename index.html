@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CryptoViz - Caesar Cipher</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>CryptoViz: Caesar Cipher Tool</h1>
+
+    <textarea id="inputText" placeholder="Enter message here..."></textarea>
+    
+    <label for="shift">Shift Key:</label>
+    <input type="number" id="shift" value="3" min="1" max="25" />
+    
+    <div class="buttons">
+      <button onclick="encrypt()">Encrypt</button>
+      <button onclick="decrypt()">Decrypt</button>
+      <button onclick="bruteForce()">Brute Force Attack</button>
+    </div>
+
+    <h3>Result:</h3>
+    <div id="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
